@@ -1,0 +1,7 @@
+{
+  "name": "PixelDialer",
+  "description": "A pixel-perfect recreation of a modern Android phone dialer app featuring call history, contacts, and a functional keypad.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
